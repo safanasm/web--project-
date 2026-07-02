@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Beauty Parlour</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff9fb;
+color:#333;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.95);
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#e91e63;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#e91e63;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:150px 8% 80px;
+background:linear-gradient(to right,#ffe7f0,#fff);
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:55px;
+color:#d81b60;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#e91e63;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+font-size:18px;
+transition:.3s;
+box-shadow:0 8px 25px rgba(233,30,99,.4);
+}
+
+.btn:hover{
+background:#c2185b;
+transform:translateY(-4px);
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.hero-image img{
+width:90%;
+max-width:550px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin:70px 0 20px;
+color:#d81b60;
+}
+
+.services{
+padding:20px 8% 80px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#fff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card h3{
+color:#e91e63;
+margin-bottom:10px;
+}
+
+.card p{
+line-height:1.7;
+}
+
+.gallery{
+padding:0 8% 80px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.testimonials{
+padding:40px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.review{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.review h4{
+color:#e91e63;
+margin-bottom:10px;
+}
+
+.cta{
+background:linear-gradient(135deg,#ff4d94,#e91e63);
+color:white;
+text-align:center;
+padding:80px 20px;
+margin-top:70px;
+}
+
+.cta h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.cta p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.cta .btn{
+background:white;
+color:#e91e63;
+font-weight:600;
+}
+
+.cta .btn:hover{
+background:#ffe5ef;
+}
+
+footer{
+background:#222;
+color:white;
+padding:50px 8%;
+text-align:center;
+}
+
+footer h2{
+color:#ff5c9f;
+margin-bottom:15px;
+}
+
+footer p{
+margin:8px 0;
+}
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:45px;
+height:45px;
+margin:8px;
+background:#e91e63;
+border-radius:50%;
+color:white;
+font-size:18px;
+text-decoration:none;
+transition:.3s;
+}
+
+.social a:hover{
+background:white;
+color:#e91e63;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text{
+margin-bottom:40px;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">Glow Beauty</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Gallery</a>
+<a href="#">Reviews</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Enhance Your Natural Beauty</h1>
+
+<p>
+Experience luxury beauty treatments, premium skincare,
+professional makeup, bridal packages, hair styling,
+facials, spa therapies and much more.
+</p>
+
+<a href="#" class="btn">Book Appointment</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<h2 class="section-title">Our Services</h2>
+
+<section class="services">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80">
+
+<div class="card-content">
+
+<h3>Professional Makeup</h3>
+
+<p>Bridal makeup, party makeup, engagement and special occasion beauty packages.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80">
+
+<div class="card-content">
+
+<h3>Hair Styling</h3>
+
+<p>Haircuts, coloring, keratin treatment, hair spa and fashionable styling.</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80">
+
+<div class="card-content">
+
+<h3>Facial & Spa</h3>
+
+<p>Relaxing facial treatments, skin rejuvenation and luxury spa therapies.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<h2 class="section-title">Beauty Gallery</h2>
+
+<section class="gallery">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80">
+
+</section>
+
+<h2 class="section-title">Happy Clients</h2>
+
+<section class="testimonials">
+
+<div class="review">
+<h4>★★★★★ Sarah</h4>
+<p>
+Amazing service and professional staff.
+Loved my bridal makeover. Highly recommended!
+</p>
+</div>
+
+<div class="review">
+<h4>★★★★★ Emily</h4>
+<p>
+Excellent facial treatment and relaxing spa.
+Will definitely visit again.
+</p>
+</div>
+
+<div class="review">
+<h4>★★★★★ Jessica</h4>
+<p>
+Beautiful ambience, affordable prices and
+excellent customer service.
+</p>
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready For A Stunning New Look?</h2>
+
+<p>Book your appointment today and let our beauty experts pamper you.</p>
+
+<a href="#" class="btn">Book Now</a>
+
+</section>
+
+<footer>
+
+<h2>Glow Beauty Parlour</h2>
+
+<p>Luxury Beauty • Hair • Makeup • Spa</p>
+
+<p>Email: info@glowbeauty.com</p>
+
+<p>Phone: +91 98765 43210</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+<p style="margin-top:25px;">
+© 2026 Glow Beauty Parlour. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
